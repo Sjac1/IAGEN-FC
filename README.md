@@ -22,7 +22,7 @@ flowchart LR
 ## Instalación
 
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone <(https://github.com/Sjac1/IAGEN-FC.git)>
 cd <CARPETA-DEL-REPOSITORIO>
 python -m venv .venv
 ```
