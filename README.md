@@ -46,10 +46,9 @@ pip install -r requirements.txt
 ## Configurar la clave
 
 1. Crea una clave en <https://aistudio.google.com/apikey>.
-2. Copia `.env`.
+2. Crea en tu proyecto `.env`. dentro del .env tiene que poner -> "GEMINI_API_KEY="
 3. Pega la clave: `GEMINI_API_KEY=tu_clave`
 
-El archivo `.env` está en `.gitignore`. **Nunca lo subas al repositorio.**
 
 ## Uso
 
