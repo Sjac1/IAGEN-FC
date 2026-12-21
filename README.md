@@ -1,4 +1,3 @@
-# IAGEN-FC
 # Extractor verificado de facturas (Ecuador)
 
 PDF con texto -> JSON validado + alertas. Modelo: `gemini-3.5-flash-lite` (Interactions API, plan gratuito).
