@@ -22,9 +22,12 @@ flowchart LR
 ## Instalación
 
 ```bash
-git clone <(https://github.com/Sjac1/IAGEN-FC.git)>
-cd <https://github.com/Sjac1/IAGEN-FC.git>
+git clone https://github.com/Sjac1/IAGEN-FC.git
+cd IAGEN-FC
 python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
+.venv/Scripts/python generar_casos.py
+.venv/Scripts/python extractor.py casos/01_normal.pdf
 ```
 
 Activa el entorno virtual:
