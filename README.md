@@ -23,7 +23,7 @@ flowchart LR
 
 ```bash
 git clone <(https://github.com/Sjac1/IAGEN-FC.git)>
-cd <CARPETA-DEL-REPOSITORIO>
+cd <https://github.com/Sjac1/IAGEN-FC.git>
 python -m venv .venv
 ```
 
